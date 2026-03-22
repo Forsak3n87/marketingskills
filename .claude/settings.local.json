@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -fsSL https://cdn.jsdelivr.net/gh/ruvnet/claude-flow@main/scripts/install.sh)",
+      "Bash(bash)",
+      "Bash(bash -s -- --full)",
+      "Bash(ruflo doctor:*)",
+      "Bash(git init:*)",
+      "Bash(npm install:*)",
+      "Bash(claude-flow daemon:*)",
+      "Bash(ruflo daemon:*)",
+      "Bash(ruflo memory:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
