@@ -10,7 +10,9 @@
       "Bash(claude-flow daemon:*)",
       "Bash(ruflo daemon:*)",
       "Bash(ruflo memory:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "mcp__Claude_Code_Remote__add_repo",
+      "mcp__Claude_Code_Remote__register_repo_root"
     ]
   }
 }
